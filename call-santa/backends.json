@@ -1,0 +1,6 @@
+{
+  "backends": [
+    "https://187-7-71-252.sslip.io",
+    "https://call-santa-production.up.railway.app"
+  ]
+}
